@@ -1,10 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1d4ed8,100:7c3aed&section=header&text=Uthpala%20Samarakoon&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Software%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Uthpala Samarakoon, Full-Stack Software Engineer" />
-
 <div align="center">
 
-<a href="https://github.com/uthpalasam7">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=60A5FA&center=true&vCenter=true&width=720&height=44&lines=Java+%C2%B7+Spring+Boot+%C2%B7+AWS;Angular+%C2%B7+React+%C2%B7+TypeScript;Building+scalable%2C+production-grade+systems;Clean+architecture.+Reliable+delivery." alt="Java, Spring Boot, AWS, Angular, React, TypeScript. Building scalable, production-grade systems." />
-</a>
+<img src="./assets/terminal-header.svg" width="100%" alt="Terminal: whoami, Uthpala Samarakoon, Full-Stack Software Engineer. Stack: Java, Spring Boot, AWS, Angular, React, TypeScript" />
 
 <p>
   <a href="https://linkedin.com/in/uthpala-sam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -74,5 +70,3 @@ I care about clean architecture, reliability and readable code.
   &nbsp;
   <a href="https://buymeacoffee.com/uthpala_sam"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0f172a,50:1d4ed8,100:7c3aed&section=footer" width="100%" alt="" />
