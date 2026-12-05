@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/terminal-header.svg" width="100%" alt="Terminal: whoami, Uthpala Samarakoon, Full-Stack Software Engineer. Stack: Java, Spring Boot, AWS, Angular, React, TypeScript" />
+<img src="./assets/header.svg" width="100%" alt="Hi, I'm Uthpala. Full-Stack Software Engineer" />
 
 <p>
   <a href="https://linkedin.com/in/uthpala-sam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -15,14 +15,9 @@
 
 <h3 align="center">About me</h3>
 
-I design and build scalable, production-grade web applications end to end.
+Full-stack software engineer from Sri Lanka. I turn messy, real-world problems into reliable software people enjoy using, and I care about clean architecture and code that's easy to build on.
 
-- **Backend:** Java, Spring Boot, Node.js, REST and GraphQL APIs
-- **Frontend:** Angular, React, TypeScript
-- **Cloud and data:** AWS, Docker, PostgreSQL, MySQL, MongoDB, Redis
-- **Currently:** building AI-powered features into full-stack products
-
-I care about clean architecture, reliability and readable code.
+🔭 **Currently:** building AI-powered features into full-stack products
 
 ---
 
