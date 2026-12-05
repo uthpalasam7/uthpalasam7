@@ -1,18 +1,88 @@
-# 💫 About Me:
-👨‍💻 Full-stack developer skilled in Node.js, React, Angular and Spring Boot.<br>🌟 Passionate about coding and problem-solving.<br>🚀 Building impactful projects through hands-on learning.<br>📚 Continuously improving and exploring new technologies.<br>💡 Driven by curiosity and innovation.
+<div align="center">
 
+<a href="https://github.com/uthpalasam7">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=Hi+there%2C+I'm+Uthpala+Samarakoon;Full-Stack+Software+Engineer;Node.js+%C2%B7+NestJS+%C2%B7+Spring+Boot;React+%C2%B7+Next.js+%C2%B7+Angular;Building+scalable%2C+production-grade+systems" alt="Typing intro" />
+</a>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/uthpala.sam7) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/uthpala_sam) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/uthpala-sam) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@uthpala_sam) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/uthpala_sam) 
+<p>
+  <a href="https://linkedin.com/in/uthpala-sam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@uthpala_sam"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://x.com/uthpala_sam"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:uthpalakasun7@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=flat&logo=heroku&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=flat&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=flat&logo=ant-design&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=flat&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat&logo=spring&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=flat&logo=reactivex&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=Hibernate&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=flat&logo=bitbucket&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=uthpalasam7&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=uthpalasam7&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/uthpala_sam) 
+---
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h3 align="center">About me</h3>
+
+Full-stack software engineer building scalable, production-grade systems end to end, from APIs and data models to the interfaces people use every day. I work mostly with **Node.js, NestJS and Spring Boot** on the backend and **React, Next.js and Angular** on the frontend, and I care about clean architecture, reliability and readable code.
+
+🔭 **Currently:** building AI-powered features into full-stack products
+
+---
+
+<h3 align="center">Tech stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,java,python,html,css,react,nextjs,angular,redux,rxjs,tailwind,sass,nodejs,nestjs,express,spring,hibernate,graphql,postgres,mysql,mongodb,redis,kafka,rabbitmq,aws,docker,githubactions,vercel,netlify,git,github,postman&perline=11" alt="TypeScript, JavaScript, Java, Python, HTML, CSS, React, Next.js, Angular, Redux, RxJS, Tailwind CSS, Sass, Node.js, NestJS, Express, Spring, Hibernate, GraphQL, PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Vercel, Netlify, Git, GitHub, Postman" />
+</p>
+
+---
+
+<h3 align="center">Featured projects</h3>
+
+<div align="center">
+
+<a href="https://github.com/uthpalasam7/ihm-hotel-school">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/pin-ihm-hotel-school-dark.svg" />
+    <img src="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/pin-ihm-hotel-school.svg" alt="ihm-hotel-school" />
+  </picture>
+</a>
+<a href="https://github.com/uthpalasam7/spring-microservice">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/pin-spring-microservice-dark.svg" />
+    <img src="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/pin-spring-microservice.svg" alt="spring-microservice" />
+  </picture>
+</a>
+
+</div>
+
+---
+
+<h3 align="center">GitHub activity</h3>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/stats-dark.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/stats.svg" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/top-langs-dark.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/top-langs.svg" alt="Top languages" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=uthpalasam7&theme=github-dark-blue&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=uthpalasam7&theme=default&hide_border=true" alt="GitHub streak" />
+</picture>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/uthpalasam7/uthpalasam7/output/snake.svg" alt="Snake eating my contribution graph" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=uthpalasam7&label=Profile%20views&color=58a6ff&style=flat" alt="Profile views" />
+  &nbsp;
+  <a href="https://buymeacoffee.com/uthpala_sam"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+</div>
