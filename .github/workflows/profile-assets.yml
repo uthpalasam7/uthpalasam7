@@ -68,38 +68,6 @@ jobs:
           path: dist/top-langs.svg
           token: ${{ env.STATS_TOKEN }}
 
-      - name: Pin card ihm-hotel-school (dark)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=ihm-hotel-school&hide_border=true&theme=dark_github
-          path: dist/pin-ihm-hotel-school-dark.svg
-          token: ${{ env.STATS_TOKEN }}
-
-      - name: Pin card ihm-hotel-school (light)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=ihm-hotel-school&hide_border=true&theme=light_github
-          path: dist/pin-ihm-hotel-school.svg
-          token: ${{ env.STATS_TOKEN }}
-
-      - name: Pin card spring-microservice (dark)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=spring-microservice&hide_border=true&theme=dark_github
-          path: dist/pin-spring-microservice-dark.svg
-          token: ${{ env.STATS_TOKEN }}
-
-      - name: Pin card spring-microservice (light)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=spring-microservice&hide_border=true&theme=light_github
-          path: dist/pin-spring-microservice.svg
-          token: ${{ env.STATS_TOKEN }}
-
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
