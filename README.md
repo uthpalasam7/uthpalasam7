@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-type-glitch.svg" width="100%" alt="Uthpala Sam, Full-Stack Software Engineer" />
+<img src="./assets/header-type-glitch.svg" width="100%" alt="Uthpala Samarakoon, Full-Stack Software Engineer" />
 
 <p>
   <a href="https://linkedin.com/in/uthpala-sam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
